@@ -1,7 +1,7 @@
 **BOSEconomy Plugin API:**
 To have your plugin interface with BOSEconomy, add BOSEconomy.jar to your plugin's build path. Use the following code to get a reference to it (called from within your main plugin class):
 
-`<<code java>>
+`
 // This variable will store the reference to BOSEconomy.
 BOSEconomy economy = null;
 
@@ -18,11 +18,11 @@ public void loadBOSEconomy()
         // BOSEconomy is now stored in the "economy" variable.
         economy = (BOSEconomy)temp;
 }
-<</code>>`
+`
 
 The following methods are available for use. These are accessed directly off of the BOSEconomy reference. It's up to your implementation to decide how you want to make this reference available where it is needed.
 
-`<<code java>>
+`
 /**
 
     * Gets the money owned by the given player name. To find an existing player,
@@ -764,7 +764,7 @@ The following methods are available for use. These are accessed directly off of 
     */
 
     public String getMoneyNameCapsProper(double money)
-<</code>>`
+`
 
 You may notice that there are some other methods in the BOSEconomy reference, as well as some static variables. These are subject to change without warning and should never be utilized by your plugin. The methods listed above, however, will rarely if ever need to be changed. When necessary, methods will be deprecated rather than removed.
 
