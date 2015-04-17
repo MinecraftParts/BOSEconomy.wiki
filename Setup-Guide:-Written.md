@@ -22,7 +22,7 @@ Once the files are in place start your server and the configuration files should
 
 ![](http://dev.minecraft.parts/images/gallery_1_168_1906.jpg)
 
-<<color red>>//NOTE: If you have no other brackets defined but default and you do not change the "exclude" value to false, /top5 will not work because it will exclude everybody who is in the default bracket. For simple systems turn this setting to false.//<</color>>
+<span style="color:red">NOTE: If you have no other brackets defined but default and you do not change the "exclude" value to false, /top5 will not work because it will exclude everybody who is in the default bracket. For simple systems turn this setting to false.</span>
 
 === Default settings.txt: ===
 
