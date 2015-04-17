@@ -1,0 +1,73 @@
+BOSEconomy supports all permission plugins that utilize Bukkit's permissions API ("SuperPerms"). The supported plugins include PermissionsEx and bPermissions.
+
+Default Permissions
+By default, players are given all of the "common" permission nodes. They are also given "BOSEconomy.accountgroup.players" and "BOSEconomy.accountgroup.banks". If the "op-permissions" plugin setting is set to "true", then ops are considered to have all permission nodes.
+
+Permission Nodes
+The following list contains every BOSEconomy permission node. View the commands page for information on which permission nodes correspond to which commands. The "accountgroup" permission nodes restrict the variety of accounts that a player can use for commands. View the account group page for information on what each account group permission node is used for.
+
+* BOSEconomy.accountgroup.players
+* BOSEconomy.accountgroup.banks
+* BOSEconomy.accountgroup.brackets
+* BOSEconomy.accountgroup.general.online
+* BOSEconomy.accountgroup.general.offline
+* BOSEconomy.accountgroup.general.players
+* BOSEconomy.accountgroup.general.banks
+* BOSEconomy.common.wallet
+* BOSEconomy.common.income
+* BOSEconomy.common.pay
+* BOSEconomy.common.mastery
+* BOSEconomy.common.stats
+* BOSEconomy.common.top5
+* BOSEconomy.common.bracket.rename
+* BOSEconomy.common.bracket.info
+* BOSEconomy.common.bracket.set
+* BOSEconomy.common.bracket.listmembers
+* BOSEconomy.common.bracket.addmember
+* BOSEconomy.common.bracket.removemember
+* BOSEconomy.common.bracket.setmultiplier
+* BOSEconomy.common.bank.rename
+* BOSEconomy.common.bank.list
+* BOSEconomy.common.bank.info
+* BOSEconomy.common.bank.mastery
+* BOSEconomy.common.bank.withdraw
+* BOSEconomy.common.bank.deposit
+* BOSEconomy.common.bank.addowner
+* BOSEconomy.common.bank.addmember
+* BOSEconomy.common.bank.removemember
+* BOSEconomy.common.bank.listmembers
+* BOSEconomy.common.request.list
+* BOSEconomy.common.request.do
+* BOSEconomy.common.about
+* BOSEconomy.common.help
+* BOSEconomy.admin.money.info
+* BOSEconomy.admin.money.set
+* BOSEconomy.admin.money.add
+* BOSEconomy.admin.money.sub
+* BOSEconomy.admin.money.clear
+* BOSEconomy.admin.money.scale
+* BOSEconomy.admin.viewmastery
+* BOSEconomy.admin.reload
+* BOSEconomy.admin.save
+* BOSEconomy.admin.bracket.create
+* BOSEconomy.admin.bracket.remove
+* BOSEconomy.admin.bracket.rename
+* BOSEconomy.admin.bracket.list
+* BOSEconomy.admin.bracket.info
+* BOSEconomy.admin.bracket.set
+* BOSEconomy.admin.bracket.listmembers
+* BOSEconomy.admin.bracket.addmember
+* BOSEconomy.admin.bracket.removemember
+* BOSEconomy.admin.bracket.setmultiplier
+* BOSEconomy.admin.bracket.clear
+* BOSEconomy.admin.bank.create
+* BOSEconomy.admin.bank.remove
+* BOSEconomy.admin.bank.rename
+* BOSEconomy.admin.bank.info
+* BOSEconomy.admin.bank.mastery
+* BOSEconomy.admin.bank.listmembers
+* BOSEconomy.admin.bank.withdraw
+* BOSEconomy.admin.bank.addowner
+* BOSEconomy.admin.bank.addmember
+* BOSEconomy.admin.bank.removemember
+* BOSEconomy.admin.payday.reset
